@@ -1,0 +1,21 @@
+fruits = ["apple", "banana", "cherry", "pear", "orange"]
+print(fruits)
+fruits.append("grape")
+print(fruits)
+fruits.remove("banana")
+print(fruits)
+fruits.insert(1, "blueberry")
+print(fruits)
+fruits.sort()
+print(fruits)
+fruits.reverse()
+print(fruits)
+fruits_sublist = fruits[1:4]
+print(fruits_sublist)
+fruits_copy = fruits.copy()
+print(fruits_copy)
+fruits.clear()
+print(fruits)
+print(fruits_copy)
+fruits = fruits_copy
+print(fruits)
